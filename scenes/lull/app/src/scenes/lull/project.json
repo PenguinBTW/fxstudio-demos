@@ -1,0 +1,109 @@
+{
+  "project": "lull",
+  "size": [
+    1920,
+    1080
+  ],
+  "trimToTimeline": true,
+  "entries": [
+    {
+      "scene": "lull/z0_margin",
+      "id": "margin",
+      "start": 0,
+      "end": 10.883
+    },
+    {
+      "scene": "lull/z1_playroom",
+      "id": "playroom",
+      "start": 7.783,
+      "end": 42.212
+    },
+    {
+      "scene": "lull/z2_pool",
+      "id": "pool",
+      "start": 40.712,
+      "end": 71.716
+    },
+    {
+      "scene": "lull/z3_library",
+      "id": "library",
+      "start": 70.516,
+      "end": 100.116
+    },
+    {
+      "scene": "lull/z4_greenhouse",
+      "id": "greenhouse",
+      "start": 94.916,
+      "end": 128.316
+    },
+    {
+      "scene": "lull/z5_snow",
+      "id": "snow",
+      "start": 126.616,
+      "end": 142.408
+    },
+    {
+      "scene": "lull/z6_dark",
+      "id": "dark",
+      "start": 142.408,
+      "end": 156.908
+    },
+    {
+      "scene": "lull/z7_home",
+      "id": "home",
+      "start": 155.508,
+      "end": 191.313
+    }
+  ],
+  "transitions": [
+    {
+      "id": "t-margin",
+      "transition": "threshold",
+      "from": "margin",
+      "to": "playroom",
+      "at": 7.783,
+      "dur": 3.1
+    },
+    {
+      "id": "t-playroom",
+      "transition": "threshold",
+      "from": "playroom",
+      "to": "pool",
+      "at": 40.712,
+      "dur": 1.5
+    },
+    {
+      "id": "t-pool",
+      "transition": "threshold",
+      "from": "pool",
+      "to": "library",
+      "at": 70.516,
+      "dur": 1.2
+    },
+    {
+      "id": "t-library",
+      "transition": "threshold",
+      "from": "library",
+      "to": "greenhouse",
+      "at": 94.916,
+      "dur": 5.2
+    },
+    {
+      "id": "t-greenhouse",
+      "transition": "threshold",
+      "from": "greenhouse",
+      "to": "snow",
+      "at": 126.616,
+      "dur": 1.7
+    },
+    {
+      "id": "t-dark",
+      "transition": "threshold",
+      "from": "dark",
+      "to": "home",
+      "at": 155.508,
+      "dur": 1.4
+    }
+  ],
+  "audio": "../../../public/audio/lull_mix.wav"
+}

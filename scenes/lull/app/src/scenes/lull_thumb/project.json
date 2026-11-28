@@ -1,0 +1,6 @@
+{
+  "project": "lull_thumb",
+  "size": [1920, 1080],
+  "entries": [{ "scene": "lull/z1_playroom", "id": "thumb", "start": 0, "end": 2, "params": { "thumb": { "t": 41.0, "cam": [-1.0, 0.75, -12.6], "at": [5.0, 4.1, -15.5], "fov": 72, "signScale": 0.38, "signLight": 4, "bannerAt": [-0.5, 0.3, 7.5] } } }],
+  "transitions": []
+}

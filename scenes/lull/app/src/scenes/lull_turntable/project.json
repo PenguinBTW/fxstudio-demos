@@ -1,0 +1,21 @@
+{
+ "project": "lull_turntable",
+ "size": [
+  1920,
+  1080
+ ],
+ "entries": [
+  {
+   "scene": "lull/turntable",
+   "id": "dr",
+   "start": 0,
+   "end": 18,
+   "params": {
+    "asset": "drowned",
+    "fit": 3.5,
+    "height": 0.5
+   }
+  }
+ ],
+ "transitions": []
+}
