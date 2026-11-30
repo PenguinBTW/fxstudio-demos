@@ -11,8 +11,18 @@ is a single copy.
 | Scene | What it is | Length |
 |---|---|---|
 | [`lull`](scenes/lull) | A first-person horror film: one continuous take through comfortable places that turn wrong (a soft play, a pool, a library, a greenhouse, a home), with original Blender-built creatures and fully code-generated sound. | 3:11 |
+| [`spiderverse-edit`](scenes/spiderverse-edit) | A Spider-Verse fan edit made by an AI agent entirely in code: cuts on the song's real hits, portal dives, a 24-screen wall, a pop-up comic book, plus a 9:16 short. **Code only, not renderable yet** (needs an unreleased f(x) Studio version; clips not included). | 0:33 |
+| [`arcane-edit`](scenes/arcane-edit) | A Jinx-centred Arcane fan edit made by an AI agent: viral-edit pacing, hand-drawn FX generated in code, and set pieces where the 2D cracks become a 3D world. **Code only, not renderable yet** (needs an unreleased f(x) Studio version; clips not included). | 0:44 |
 
 [![lull: the playroom](scenes/lull/samples/01_playroom.jpg)](scenes/lull)
+
+| Spider-Verse edit | Arcane edit |
+|---|---|
+| [![The pop-up comic book](scenes/spiderverse-edit/samples/02_popup_book.jpg)](scenes/spiderverse-edit) | [![The hex cracks](scenes/arcane-edit/samples/01_hex_cracks.jpg)](scenes/arcane-edit) |
+
+> The two fan edits are published as **raw scene code** so you can read how they were made. They can't be rendered yet: they
+> use footage-compositing features from an f(x) Studio version that isn't out, and the copyrighted clips aren't included.
+> The full videos are linked in the video description.
 
 ## Using a scene
 
